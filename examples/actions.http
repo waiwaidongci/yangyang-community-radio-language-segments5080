@@ -488,3 +488,696 @@ Content-Type: application/json
     "target_language": "es"
   }
 }
+
+###
+
+# Simulcast 1. Expected HTTP 200: Pareto roster options (idempotent)
+POST {{base}}/v1/actions/plan-simulcast-roster
+Content-Type: application/json
+Idempotency-Key: roster-weekend-1
+
+{
+  "roster": "weekend-simulcast",
+  "stations": [
+    {
+      "station": "jia-fm",
+      "pieces": [
+        {
+          "piece": "jia-fm-00",
+          "language": "zh",
+          "sessions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "piece": "jia-fm-01",
+          "language": "es",
+          "sessions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "piece": "jia-fm-02",
+          "language": "en",
+          "sessions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "piece": "jia-fm-03",
+          "language": "zh",
+          "sessions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "piece": "jia-fm-04",
+          "language": "es",
+          "sessions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "piece": "jia-fm-05",
+          "language": "en",
+          "sessions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "piece": "jia-fm-06",
+          "language": "zh",
+          "sessions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "piece": "jia-fm-07",
+          "language": "es",
+          "sessions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "piece": "jia-fm-08",
+          "language": "en",
+          "sessions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "piece": "jia-fm-09",
+          "language": "zh",
+          "sessions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "piece": "jia-fm-10",
+          "language": "es",
+          "sessions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "piece": "jia-fm-11",
+          "language": "en",
+          "sessions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "station": "yi-fm",
+      "pieces": [
+        {
+          "piece": "yi-fm-00",
+          "language": "zh",
+          "sessions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "piece": "yi-fm-01",
+          "language": "es",
+          "sessions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "piece": "yi-fm-02",
+          "language": "en",
+          "sessions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "piece": "yi-fm-03",
+          "language": "zh",
+          "sessions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "piece": "yi-fm-04",
+          "language": "es",
+          "sessions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "piece": "yi-fm-05",
+          "language": "en",
+          "sessions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "piece": "yi-fm-06",
+          "language": "zh",
+          "sessions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "piece": "yi-fm-07",
+          "language": "es",
+          "sessions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "piece": "yi-fm-08",
+          "language": "en",
+          "sessions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "piece": "yi-fm-09",
+          "language": "zh",
+          "sessions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "piece": "yi-fm-10",
+          "language": "es",
+          "sessions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "piece": "yi-fm-11",
+          "language": "en",
+          "sessions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "station": "bing-fm",
+      "pieces": [
+        {
+          "piece": "bing-fm-00",
+          "language": "zh",
+          "sessions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "piece": "bing-fm-01",
+          "language": "es",
+          "sessions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "piece": "bing-fm-02",
+          "language": "en",
+          "sessions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "piece": "bing-fm-03",
+          "language": "zh",
+          "sessions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "piece": "bing-fm-04",
+          "language": "es",
+          "sessions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "piece": "bing-fm-05",
+          "language": "en",
+          "sessions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "piece": "bing-fm-06",
+          "language": "zh",
+          "sessions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "piece": "bing-fm-07",
+          "language": "es",
+          "sessions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "piece": "bing-fm-08",
+          "language": "en",
+          "sessions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "piece": "bing-fm-09",
+          "language": "zh",
+          "sessions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "piece": "bing-fm-10",
+          "language": "es",
+          "sessions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "piece": "bing-fm-11",
+          "language": "en",
+          "sessions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        }
+      ]
+    }
+  ]
+}
+
+###
+
+# Simulcast 2. Expected HTTP 200: read back the roster before booking
+POST {{base}}/v1/actions/read-simulcast-roster
+Content-Type: application/json
+
+{"roster": "weekend-simulcast"}
+
+###
+
+# Simulcast 3. Expected HTTP 200: book booths and specials (replace the digest)
+POST {{base}}/v1/actions/book-simulcast-resources
+Content-Type: application/json
+Idempotency-Key: booking-weekend-1
+
+{"roster": "weekend-simulcast", "booking": "duty-desk-1", "option_digest": "<digest-from-step-1>"}

@@ -45,6 +45,7 @@ service/             业务服务包
     audiences.py       Maintain current audience profiles with sponsor and channel constraints.
     decisions.py       Use structured domain evidence and preserve exact quoted provenance.
     desk.py            Capture follow-up questions and enforce reviewed handoff state transitions.
+    broadcast.py       Plan three-station rosters and book interpretation booths and specials.
     index.py           Retrieve snapshot-local evidence and produce extractive, reader-bound proofs.
     releases.py        Stage immutable source snapshots and cut over atomically to a reviewed edition.
     workflow.py        Wire each guide's actions through the same transactional operator interface.
